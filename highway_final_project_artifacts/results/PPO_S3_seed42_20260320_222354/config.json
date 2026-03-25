@@ -1,0 +1,43 @@
+{
+  "algo": "PPO",
+  "seed": 42,
+  "env_id": "highway-fast-v0",
+  "train_config": {
+    "lanes_count": 3,
+    "vehicles_count": 40,
+    "initial_spacing": 0.1,
+    "duration": 40,
+    "simulation_frequency": 15,
+    "policy_frequency": 3,
+    "other_vehicles_type": "highway_env.vehicle.behavior.AggressiveVehicle"
+  },
+  "eval_config": {
+    "lanes_count": 3,
+    "vehicles_count": 40,
+    "initial_spacing": 0.1,
+    "other_vehicles_type": "highway_env.vehicle.behavior.AggressiveVehicle",
+    "duration": 40
+  },
+  "stage_idx": 3,
+  "stage_timesteps": 150000,
+  "n_envs": 8,
+  "params": {
+    "learning_rate": 0.0003,
+    "n_steps": 512,
+    "batch_size": 256,
+    "n_epochs": 10,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "clip_range": 0.2,
+    "ent_coef": 0.01,
+    "policy_kwargs": {
+      "net_arch": [
+        128,
+        128
+      ]
+    },
+    "device": "auto"
+  },
+  "eval_every_timesteps": 40000,
+  "n_eval_episodes": 3
+}

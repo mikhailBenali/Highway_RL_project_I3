@@ -1,0 +1,34 @@
+{
+  "selection_mode": "stage3_only",
+  "selected_algo": "DQN",
+  "selected_best_model_path": "/home/mikhail/Documents/EFREI/RL/Projet_final/Highway-env-project-main/highway_final_project_artifacts/results/DQN_S3_seed42_20260324_074227/models/best_model.zip",
+  "ppo_stage3_folder": "PPO_S3_seed42_20260321_223619",
+  "dqn_stage3_folder": "DQN_S3_seed42_20260324_074227",
+  "a2c_stage3_folder": "A2C_S3_seed42_20260324_162417",
+  "a2c_hidden": [
+    256,
+    256
+  ],
+  "eval_episodes": 30,
+  "eval_n_envs": 1,
+  "results": [
+    {
+      "algo": "PPO",
+      "path": "/home/mikhail/Documents/EFREI/RL/Projet_final/Highway-env-project-main/highway_final_project_artifacts/results/PPO_S3_seed42_20260321_223619/models/best_model.zip",
+      "mean_reward": 25.26466416721869,
+      "aux": 36.0
+    },
+    {
+      "algo": "DQN",
+      "path": "/home/mikhail/Documents/EFREI/RL/Projet_final/Highway-env-project-main/highway_final_project_artifacts/results/DQN_S3_seed42_20260324_074227/models/best_model.zip",
+      "mean_reward": 25.750856657655,
+      "aux": 35.4
+    },
+    {
+      "algo": "A2C",
+      "path": "/home/mikhail/Documents/EFREI/RL/Projet_final/Highway-env-project-main/highway_final_project_artifacts/results/A2C_S3_seed42_20260324_162417/models/best_model.pth",
+      "mean_reward": 25.031332043720873,
+      "aux": 8.319884583577704
+    }
+  ]
+}
